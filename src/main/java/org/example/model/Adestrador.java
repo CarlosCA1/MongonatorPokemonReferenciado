@@ -4,9 +4,18 @@ package org.example.model;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
+
+/**
+ * Representa un adestrador de Pokémon.
+ * Se mapea a la colección "adestradores" en MongoDB.
+ */
 @Document(collection = "adestradores")
 public class Adestrador {
 
+    /**
+     * Identificador del documento en MongoDB.
+     * Anotado con @Id para que Spring Data lo reconozca como la clave primaria.
+     */
     @Id
     private String id;
 

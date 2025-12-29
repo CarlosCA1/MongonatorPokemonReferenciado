@@ -1,25 +1,31 @@
 package org.example.model;
 
-
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.util.List;
 
+/**
+ * Representa un Pokémon almacenado en la colección "pokemons".
+ * Utiliza una referencia por id de adestrador (campo idAdestrador).
+ */
 @Document(collection = "pokemons")
 public class Pokemon {
 
+    /**
+     * Identificador del documento en MongoDB.
+     * Anotado con @Id para que Spring Data lo reconozca como la clave primaria.
+     */
     @Id
     private String id;
 
+    private String nome;
     private List<String> tipo;
     private int nivel;
     private List<String> habilidades;
 
-    //gardamos o ID do adestrador
-    private String id_adestrador;
-
-    // ---- GETTERS & SETTERS ----
+    // Referencia normal
+    private String idAdestrador;
 
 
     public String getId() {
@@ -28,6 +34,14 @@ public class Pokemon {
 
     public void setId(String id) {
         this.id = id;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
     }
 
     public List<String> getTipo() {
@@ -54,11 +68,11 @@ public class Pokemon {
         this.habilidades = habilidades;
     }
 
-    public String getId_adestrador() {
-        return id_adestrador;
+    public String getIdAdestrador() {
+        return idAdestrador;
     }
 
-    public void setId_adestrador(String id_adestrador) {
-        this.id_adestrador = id_adestrador;
+    public void setIdAdestrador(String idAdestrador) {
+        this.idAdestrador = idAdestrador;
     }
 }

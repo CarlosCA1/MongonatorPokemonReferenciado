@@ -1,0 +1,9 @@
+[
+  {
+    "nome": "Bulbasaur",
+    "tipo": ["Planta"],
+    "nivel": 5,
+    "habilidades": ["Látigo cepa"],
+    "idAdestrador": "665f0c6a4d3c2e7f9b1a1234"
+  }
+]
